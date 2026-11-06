@@ -1,0 +1,10 @@
+{
+  "mentor.prompt.txt": "9d3fe2089f97a2e35c268c0ffcdac97baaf656b668c9786adaeae9cb239d097e",
+  "mentor.local.prompt.txt": "9824d7634c182f90f817f32cf7d66e34cba36ccd208799b7936246622a97a02f",
+  "local-runtime.lock.json": "5eff3249fe1323dfce1266c9b3ac3be72c44d4eb8e46fea35787d7d1f856cd09",
+  "mentor_local/chat.py": "f15d7d45dbc9267f29d43db2c8ef429ed590087e7b8faa3f689d1ddded0cf05c",
+  "mentor_local/app_facts.py": "ebd8a2c6ac4383f139c34bbf6a13a305fe515bf3368f9f62104a175a5592b9cf",
+  "mentor_local/calculator.py": "709c1f7f0b95f22efddeadbf3678ac01ec108de23fd76604398855e9245444a4",
+  "mentor_local/runtime.py": "33b197dd56ff4861b20bd476b48941d8da963a696760ee2cd7a222031fb15915",
+  "mentor_local/storage.py": "40e1de11ef8dc0ba231a29fc1683cc0f485f8a30d35c0066aa841116161bd9a2"
+}

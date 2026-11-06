@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Учебная память остаётся на этом компьютере при обычном git add.
+memory/
+.env
+.env.*
+!.env.example
+.local/
+reports/private/
+
+
+# Временные файлы автоматических проверок.
+.runtime/

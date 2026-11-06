@@ -1,0 +1,6 @@
+test_each_lesson_keeps_its_pending_action_through_finish_note_and_reopening (test_lesson_resume.PreparedLessonResumeChecks.test_each_lesson_keeps_its_pending_action_through_finish_note_and_reopening) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.669s
+
+OK

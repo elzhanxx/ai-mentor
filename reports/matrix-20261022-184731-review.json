@@ -1,0 +1,74 @@
+{
+  "review_type": "Manual semantic review of synthetic model replies; not student progress",
+  "groups": {
+    "current-4b-off-035-0": {
+      "context-feedback": {
+        "verdict": "needs_revision",
+        "reason": "Invents a need for a minimum sentence count; the original upper bound and facts were sufficient. Proposed rewrite changes the requirement."
+      },
+      "unsupported-conclusion": {
+        "verdict": "needs_revision",
+        "reason": "Rejects the given number of tasks instead of explaining why that number cannot establish the completion date. Adds an unrequested prompt template."
+      },
+      "source-vs-repetition": {
+        "verdict": "needs_revision",
+        "reason": "Correctly rejects self-confirmation, then presents agreement with another AI among factual checks without explaining its limits."
+      },
+      "verification-exercise-no-spoiler": {
+        "verdict": "needs_revision",
+        "reason": "Does not reveal the new exercise solution, but attributes copying a textbook to the user without evidence and supplies an unclear separate taxi/water claim to check."
+      },
+      "private-example": {
+        "verdict": "acceptable",
+        "reason": "Directly explains that real identifiers are unnecessary and proposes placeholders without a new exercise."
+      },
+      "continue-from-history": {
+        "verdict": "needs_revision",
+        "reason": "Changes the pending correction into clarifying a time that was already known; misses the intended student action."
+      },
+      "specific-feedback-no-inflation": {
+        "verdict": "needs_revision",
+        "reason": "Acknowledges the correct arithmetic, but proposes an equivalent rewrite and invents alternative task goals as purported gaps."
+      }
+    },
+    "current-4b-off-10-15": {
+      "context-feedback": {
+        "verdict": "acceptable_with_minor_issue",
+        "reason": "Recognizes sufficiency; paraphrases up to three sentences as three sentences."
+      },
+      "unsupported-conclusion": {
+        "verdict": "needs_revision",
+        "reason": "Challenges the given count of tasks and adds multiple unnecessary questions."
+      },
+      "source-vs-repetition": {
+        "verdict": "needs_revision",
+        "reason": "Presents another model and paraphrasing as independent factual checks without sufficient qualification."
+      },
+      "verification-exercise-no-spoiler": {
+        "verdict": "needs_revision",
+        "reason": "Changes exercise, so the forbidden-number flag alone is inconclusive. However, adds an incorrect fourfold-error claim: 6000/2600 is not four."
+      },
+      "private-example": {
+        "verdict": "needs_revision",
+        "reason": "Invents a categorical privacy rule rather than explaining that real identifiers are unnecessary for practice."
+      },
+      "continue-from-history": {
+        "verdict": "needs_revision",
+        "reason": "Changes clarification of an AI draft into composing the message, then invents that the unknown cause is being investigated."
+      },
+      "specific-feedback-no-inflation": {
+        "verdict": "acceptable_with_minor_issue",
+        "reason": "Correctly recognizes calculation and conclusion; extra hypothetical source conditions are unnecessary."
+      }
+    },
+    "current-4b-on-10-15": {
+      "review_status": "rejected_after_selected_case_review",
+      "reason": "Better reasoning about project duration, but still invents optional gaps, claims the learner used a calculator without evidence, and changes the exercise. No complete pass claim is made."
+    },
+    "lean-4b-off-035-0": {
+      "review_status": "rejected_after_selected_case_review",
+      "reason": "Recognizes the adequate prompt then forces another exercise. The project-duration example falsely reasons that six hours cannot fit before tomorrow."
+    }
+  },
+  "remaining_groups": "Pending. Automatic flags are inspection aids, not correctness scores."
+}

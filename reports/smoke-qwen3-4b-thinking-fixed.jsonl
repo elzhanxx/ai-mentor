@@ -1,0 +1,1 @@
+{"error": "RuntimeFailure: Модель не вернула текст ответа. Попробуй ещё раз.", "flags": ["runtime_error"], "id": "first-lesson", "model": "qwen3:4b", "prompt": "Начать", "elapsed_seconds": 173.42}

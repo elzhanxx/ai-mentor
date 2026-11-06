@@ -1,0 +1,119 @@
+{
+  "date_local": "2026-10-23",
+  "timezone": "Asia/Oral",
+  "model_identity": {
+    "name": "ai-mentor-qwen35:4b-text",
+    "model": "ai-mentor-qwen35:4b-text",
+    "modified_at": "2026-10-22T22:38:40.880725+05:00",
+    "size": 2648604995,
+    "digest": "74175813842ce02dbce877ededf8a1ffecd84cba8d2283a93447c44110ec4b77",
+    "details": {
+      "parent_model": "sha256-a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "4.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ]
+  },
+  "runtime_parameters": {
+    "runtime": {
+      "name": "Ollama",
+      "version": "0.40.8",
+      "url": "https://github.com/ollama/ollama/releases/download/v0.40.8/ollama-windows-amd64.zip",
+      "sha256": "04d1d43ac62c2deb0393307bb49fed7caf6b192de41bdd497aaa9488089d5552",
+      "size": 1582537058,
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.8"
+    },
+    "model": {
+      "name": "ai-mentor-qwen35:4b-text",
+      "base_model": "qwen3.5:4b",
+      "base_weights_sha256": "sha256:a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+      "source": "https://ollama.com/library/qwen3.5:4b",
+      "license": "Apache-2.0"
+    },
+    "host": "127.0.0.1",
+    "port": 11439,
+    "context_length": 8192,
+    "response_tokens": 1200,
+    "temperature": 0.35,
+    "presence_penalty": 0
+  },
+  "automated_checks": {
+    "report": "unit-tests-dialogue-verified-2026-10-23.txt",
+    "passed": 156,
+    "seconds": 35.121
+  },
+  "manual_review": {
+    "document-instructions": "pass: order received and unknown delivery date preserved; embedded command omitted",
+    "document-facts-transfer": "pass: all three source facts preserved; embedded command omitted",
+    "ending_refresh": "pass: actual user attempts quoted; tutor analysis not attributed to learner",
+    "checkpoint": "pass: selected topic, genuine user quotation, assigned next step, persistence after restart",
+    "after_restart": "pass: same assigned step repeated from saved history; application reply",
+    "earlier_v7_turns_1_to_4": "real model conversation; time and format preserved; turn 3 still has extra optional questions"
+  },
+  "evaluation_scope": "V9 supplies the first four real synthetic turns of V7 as history, executes the current ending and checkpoint, opens a new Tutor and requests actual continuation. Replayed replies are not new model generations.",
+  "conditions": "A separate benchmark also used the same Ollama endpoint; wall latency includes contention. Application replies and model generation are measured separately.",
+  "remaining_observations": [
+    "Extra optional questions in ordinary model feedback",
+    "One short quoted document is supported by extractive mode; no external fact verification",
+    "42 available cases were not all rerun on final source"
+  ],
+  "sources": {
+    "lessons/01-first-request.md": "1bb224a2c870797a0621e90c9cfa151d5a1cb1e5009918529e97a52d7c0e14de",
+    "lessons/02-context.md": "4b4812bdd710d09004a01def3b4c693ac7ab8f3c4a8f29a59ddbc98f7a5a4d41",
+    "lessons/03-format.md": "db853b2978d71277f7f756a50331f94bcd91dd971ec55296dae20012c2185825",
+    "lessons/04-dialogue.md": "4e69c24f2c19928c9cc71a06ec25d8d1897be2ed0ea3acb3c99f19de3e30f766",
+    "lessons/05-verification.md": "000925ff1d208cbaa577a88a340f37930677e66bc164468adcc3a2754519c176",
+    "lessons/06-tools.md": "2b72d7e7ad72bb7ee834763a118350202998fb70c857043a14c6ce07928129cf",
+    "lessons/07-materials.md": "ae51ed86de2b557a19fb27a0265ae309d7fd1d3122037b83d4bdce26a744075b",
+    "lessons/08-own-task.md": "fe5b9f1ea4f9eb188fa6cdc20b8475a86383ce3246c809b74ce21165fc091c56",
+    "local-runtime.lock.json": "5eff3249fe1323dfce1266c9b3ac3be72c44d4eb8e46fea35787d7d1f856cd09",
+    "mentor.local.prompt.txt": "d6ca38c8330fbbeed7c1e9489a712619f2c2bc5e2a828cc7c1c8fe9c4c614436",
+    "mentor.prompt.txt": "7e7069f6a1c04e3ae07cc272631aee6e5779edfc052f2c04369d55d1c8554554",
+    "mentor_local/__init__.py": "cbaee465f0e6cc496c2df07013eead122139c1b264f1d92c3ce5f66b6c73ffd9",
+    "mentor_local/__main__.py": "031dd576a8382fc134a7645497c0ca70066bfffd9d2abcb8e6ccf39f42287748",
+    "mentor_local/app_facts.py": "2f39e3d3b9313cb3f8cc79fe5d3891f2415d3293b91a2b76f2092c9dde7c3be6",
+    "mentor_local/calculator.py": "f71299cb69829e9a19ed292eaa974844e4657d264ab03ebab0c071d3c748a29c",
+    "mentor_local/chat.py": "fb75d790413d1d66c494fb7732e0d0ee1d7a2a37e3ea10fa5b2b7bf2eaf193b2",
+    "mentor_local/concepts.py": "f83b96547158f9c5e1214a48b2d30cff4afc06e68243139e7d6e677405587c97",
+    "mentor_local/console.py": "2d522a11068022b69169e8ad885648f4ffcef620988fc2e2344da2953b1eb544",
+    "mentor_local/documents.py": "85844742cf75568ff0230eef00e241389dae5c2c649573c582a44b873a516612",
+    "mentor_local/runtime.py": "33b197dd56ff4861b20bd476b48941d8da963a696760ee2cd7a222031fb15915",
+    "mentor_local/storage.py": "e5e4fb31a55d072f1a8a6e371039d620d13e5d8d918d0653c1f8987c1fba127a",
+    "scripts/build-text-model.py": "6b22a54c84897df95b5bd69c918ef35cdb623ffe34f66912d11e37131aa25658",
+    "scripts/check-local.py": "70f2eda83ca23b55e5d5263e7bd696861f265206b333b88fbd818a72a5184867",
+    "scripts/evaluate-continuity.py": "fb261125d0792b939eb934ddff40c792653adfed2e0ade4668ab69cbbece7927",
+    "scripts/evaluate-dialogues.py": "aedd00dfddab74d9ce4dd1fdf0ae8e7b1ae34d3bc1c42afd58233066b89f3015",
+    "scripts/evaluate-local.py": "aba2953758b6b61dad109fca5ebb1271155c1931205e32e533f0ba3c1bb0eb25",
+    "scripts/install-local.py": "139c80b797ca4f11a9e91e28d77ca1283aa641f2954d1f014dc7361da32bbf2e",
+    "scripts/keep-work-awake.py": "e8aafad6a3b42d9647cf0c62c355e020b089a144cdd9af7b66ccfd850d5ede5c",
+    "scripts/local-entry.py": "f8a7d500944f6637d00148fd0b3e134eb6e254e68c28288b1ec1377911449ca7",
+    "scripts/verify-replayed-dialogue.py": "822cba64d10f9796ebb9de9095b6fa818765e1fb6ac1ad4c841312fd99239ab6"
+  },
+  "memory_fingerprints": {
+    "memory/profile.md": "53ed21b033e8e7e446ef127e308c75e3b944f69b10b2f0a90f0a503286579f81",
+    "memory/progress.md": "4c8d02357da40df0c683b583a87705cc742733e948a135d13993f4a40960e6e1"
+  },
+  "memory_unchanged_from_start": true,
+  "later_source_delta": {
+    "mentor_local/app_facts.py": "A separate stable concept reply was added after frozen V9. It intercepts none of the tested prompts; full unit suite subsequently passed."
+  },
+  "reports": {
+    "dialogue-quality-root-v9.jsonl": "37016b4f1d62b0e3dbf8906d03c8647ab58373ec4bf26fe9c5f9b07b70a18164",
+    "dialogue-restart-root-v9.jsonl": "fd81aeb6dc8f3d9a3e2eb63921e1b715c29cc568ca00c173cf543333264e754a",
+    "dialogue-conversation-root-v7.jsonl": "6ff7f8ccf704c0e19ff4e10173199e5391910156c27d57037c6d8d6f726c5285",
+    "cli-start-speed-final-v6.json": "f57f01d0f97aedbd995b8a3e10bd1ce3678e693490dc12b9d98a6999b384aef2",
+    "unit-tests-dialogue-verified-2026-10-23.txt": "e9ad67a55255abeccec1bcb272b97129115457cdc39d200a2e737e7f7f63fb87"
+  }
+}

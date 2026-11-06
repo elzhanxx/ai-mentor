@@ -1,0 +1,7 @@
+test_a_length_limited_last_answer_is_marked_when_the_window_reopens (test_cli_workflow.InteractiveChecks.test_a_length_limited_last_answer_is_marked_when_the_window_reopens) ... ok
+test_finish_saves_a_grounded_note_and_restart_does_not_repeat_the_lesson (test_cli_workflow.InteractiveChecks.test_finish_saves_a_grounded_note_and_restart_does_not_repeat_the_lesson) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.463s
+
+OK

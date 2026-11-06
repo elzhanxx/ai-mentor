@@ -1,0 +1,12 @@
+test_closure_keeps_the_actual_checking_step_instead_of_returning_to_lesson_one (test_practice_closure.PracticeClosureChecks.test_closure_keeps_the_actual_checking_step_instead_of_returning_to_lesson_one) ... ok
+test_empty_history_does_not_invent_practice_or_tutor_help (test_practice_closure.PracticeClosureChecks.test_empty_history_does_not_invent_practice_or_tutor_help) ... ok
+test_first_attempt_is_quoted_verbatim_and_followup_requires_prior_attempt (test_practice_closure.PracticeClosureChecks.test_first_attempt_is_quoted_verbatim_and_followup_requires_prior_attempt) ... ok
+test_large_attempts_do_not_create_an_unbounded_closing_reply (test_practice_closure.PracticeClosureChecks.test_large_attempts_do_not_create_an_unbounded_closing_reply) ... ok
+test_saved_closure_cites_latest_two_user_attempts_without_calling_model (test_practice_closure.PracticeClosureChecks.test_saved_closure_cites_latest_two_user_attempts_without_calling_model) ... ok
+test_stateless_closure_does_not_change_actual_state_or_disk (test_practice_closure.PracticeClosureChecks.test_stateless_closure_does_not_change_actual_state_or_disk) ... ok
+test_tutor_examples_and_earlier_unmarked_revision_are_not_user_evidence (test_practice_closure.PracticeClosureChecks.test_tutor_examples_and_earlier_unmarked_revision_are_not_user_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.538s
+
+OK

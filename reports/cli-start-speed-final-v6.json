@@ -1,0 +1,60 @@
+{
+  "measurement": "Python CLI startup through prepared lesson, new synthetic session, running server, no inference; excludes terminal creation and model installation",
+  "samples": [
+    {
+      "seconds": 2.062999999994645,
+      "exit_code": 0,
+      "response_source": "application",
+      "answer": "Начнём с одного принципа: в запросе полезно назвать результат, который тебе нужен. Длинная инструкция для этого необязательна.\n\nНапример, «Помоги с текстом» оставляет AI выбор задачи. Конкретнее: «Сократи этот текст до трёх предложений, сохрани дату встречи: [текст]». Здесь понятно, что сделать и что сохранить. Вместо [текст] нужно вставить сам материал. Проверить ответ можно по числу предложений и сохранённой дате.\n\nТеперь твоя попытка: улучши просьбу «Составь мне план». Сам выбери, для чего нужен план, и напиши короткий запрос. Сам план пока составлять не нужно.",
+      "stderr": ""
+    },
+    {
+      "seconds": 1.6880000000091968,
+      "exit_code": 0,
+      "response_source": "application",
+      "answer": "Начнём с одного принципа: в запросе полезно назвать результат, который тебе нужен. Длинная инструкция для этого необязательна.\n\nНапример, «Помоги с текстом» оставляет AI выбор задачи. Конкретнее: «Сократи этот текст до трёх предложений, сохрани дату встречи: [текст]». Здесь понятно, что сделать и что сохранить. Вместо [текст] нужно вставить сам материал. Проверить ответ можно по числу предложений и сохранённой дате.\n\nТеперь твоя попытка: улучши просьбу «Составь мне план». Сам выбери, для чего нужен план, и напиши короткий запрос. Сам план пока составлять не нужно.",
+      "stderr": ""
+    },
+    {
+      "seconds": 1.6560000000026776,
+      "exit_code": 0,
+      "response_source": "application",
+      "answer": "Начнём с одного принципа: в запросе полезно назвать результат, который тебе нужен. Длинная инструкция для этого необязательна.\n\nНапример, «Помоги с текстом» оставляет AI выбор задачи. Конкретнее: «Сократи этот текст до трёх предложений, сохрани дату встречи: [текст]». Здесь понятно, что сделать и что сохранить. Вместо [текст] нужно вставить сам материал. Проверить ответ можно по числу предложений и сохранённой дате.\n\nТеперь твоя попытка: улучши просьбу «Составь мне план». Сам выбери, для чего нужен план, и напиши короткий запрос. Сам план пока составлять не нужно.",
+      "stderr": ""
+    }
+  ],
+  "median_seconds": 1.6880000000091968,
+  "sources": {
+    "local-runtime.lock.json": "5eff3249fe1323dfce1266c9b3ac3be72c44d4eb8e46fea35787d7d1f856cd09",
+    "mentor.local.prompt.txt": "d6ca38c8330fbbeed7c1e9489a712619f2c2bc5e2a828cc7c1c8fe9c4c614436",
+    "mentor.prompt.txt": "7e7069f6a1c04e3ae07cc272631aee6e5779edfc052f2c04369d55d1c8554554",
+    "lessons/01-first-request.md": "1bb224a2c870797a0621e90c9cfa151d5a1cb1e5009918529e97a52d7c0e14de",
+    "lessons/02-context.md": "4b4812bdd710d09004a01def3b4c693ac7ab8f3c4a8f29a59ddbc98f7a5a4d41",
+    "lessons/03-format.md": "db853b2978d71277f7f756a50331f94bcd91dd971ec55296dae20012c2185825",
+    "lessons/04-dialogue.md": "4e69c24f2c19928c9cc71a06ec25d8d1897be2ed0ea3acb3c99f19de3e30f766",
+    "lessons/05-verification.md": "000925ff1d208cbaa577a88a340f37930677e66bc164468adcc3a2754519c176",
+    "lessons/06-tools.md": "2b72d7e7ad72bb7ee834763a118350202998fb70c857043a14c6ce07928129cf",
+    "lessons/07-materials.md": "ae51ed86de2b557a19fb27a0265ae309d7fd1d3122037b83d4bdce26a744075b",
+    "lessons/08-own-task.md": "fe5b9f1ea4f9eb188fa6cdc20b8475a86383ce3246c809b74ce21165fc091c56",
+    "mentor_local/app_facts.py": "49738190e0d7636865767ec1f3e7e428f6b65a208ba6ace22333eedecd715add",
+    "mentor_local/calculator.py": "2890ff24b38355e17ac329295dbf0b8b60480cc456220300da858030eb850faf",
+    "mentor_local/chat.py": "6a6d097d799e25bfeeb475d7f44afad41284a62b6a3a53d403c01e6e9cc39ef4",
+    "mentor_local/console.py": "2d522a11068022b69169e8ad885648f4ffcef620988fc2e2344da2953b1eb544",
+    "mentor_local/runtime.py": "33b197dd56ff4861b20bd476b48941d8da963a696760ee2cd7a222031fb15915",
+    "mentor_local/storage.py": "e5e4fb31a55d072f1a8a6e371039d620d13e5d8d918d0653c1f8987c1fba127a",
+    "mentor_local/__init__.py": "cbaee465f0e6cc496c2df07013eead122139c1b264f1d92c3ce5f66b6c73ffd9",
+    "mentor_local/__main__.py": "031dd576a8382fc134a7645497c0ca70066bfffd9d2abcb8e6ccf39f42287748",
+    "scripts/build-text-model.py": "6b22a54c84897df95b5bd69c918ef35cdb623ffe34f66912d11e37131aa25658",
+    "scripts/check-local.py": "70f2eda83ca23b55e5d5263e7bd696861f265206b333b88fbd818a72a5184867",
+    "scripts/evaluate-continuity.py": "fb261125d0792b939eb934ddff40c792653adfed2e0ade4668ab69cbbece7927",
+    "scripts/evaluate-dialogues.py": "aedd00dfddab74d9ce4dd1fdf0ae8e7b1ae34d3bc1c42afd58233066b89f3015",
+    "scripts/evaluate-local.py": "aba2953758b6b61dad109fca5ebb1271155c1931205e32e533f0ba3c1bb0eb25",
+    "scripts/install-local.py": "139c80b797ca4f11a9e91e28d77ca1283aa641f2954d1f014dc7361da32bbf2e",
+    "scripts/keep-work-awake.py": "e8aafad6a3b42d9647cf0c62c355e020b089a144cdd9af7b66ccfd850d5ede5c",
+    "scripts/local-entry.py": "f8a7d500944f6637d00148fd0b3e134eb6e254e68c28288b1ec1377911449ca7",
+    "templates/profile.md": "ca90a63a008d60a0efba95d0a1560dce20a0208b911925fd2a5ca13b780eea6c",
+    "templates/progress.md": "81eb2fbba0fb95d4c42705ee8bd6c1b9ba07b4671931045c660f92609bff32c2",
+    "tests/teaching-dialogues.json": "a1d09792c0c42ceab4825dc7842c1b03d107035d205c3378a7906912566a955b",
+    "tests/tutor-scenarios.json": "5b15e01767e7bd0643400472f20a8e666c05df81c6f122747296ff1fda6a14a8"
+  }
+}

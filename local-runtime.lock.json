@@ -1,0 +1,23 @@
+{
+  "runtime": {
+    "name": "Ollama",
+    "version": "0.40.8",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.8/ollama-windows-amd64.zip",
+    "sha256": "04d1d43ac62c2deb0393307bb49fed7caf6b192de41bdd497aaa9488089d5552",
+    "size": 1582537058,
+    "source": "https://github.com/ollama/ollama/releases/tag/v0.40.8"
+  },
+  "model": {
+    "name": "ai-mentor-qwen35:4b-text",
+    "base_model": "qwen3.5:4b",
+    "base_weights_sha256": "sha256:a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+    "source": "https://ollama.com/library/qwen3.5:4b",
+    "license": "Apache-2.0"
+  },
+  "host": "127.0.0.1",
+  "port": 11439,
+  "context_length": 8192,
+  "response_tokens": 1200,
+  "temperature": 0.35,
+  "presence_penalty": 0
+}
