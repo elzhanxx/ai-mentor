@@ -133,3 +133,4 @@ try {
     [Console]::Error.WriteLine("Наставник не запущен: $($_.Exception.Message)")
     exit 1
 }
+
